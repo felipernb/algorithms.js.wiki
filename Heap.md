@@ -27,7 +27,7 @@ var maxHeap = new Heap.MaxHeap();
 var minHeap = new Heap.MinHeap();
 ```
 
-### heap.insert(n)
+### Heap.prototype.insert(n)
 Insert the element into the heap, in O(lg n)
 ```javascript
 maxHeap.insert(4);
@@ -42,7 +42,7 @@ maxHeap.insert(5);
  * Or, represented as the array: [4, 10, 5]
  */
 ```
-### heap.isEmpty()
+### Heap.prototype.isEmpty()
 Boolean indicating whether the heap is empty
 ```javascript
 var maxHeap = new Heap.MaxHeap();
@@ -51,7 +51,7 @@ maxHeap.insert(4);
 heap.isEmpty(); // false
 ```
 
-### heap.extract()
+### Heap.prototype.extract()
 Extracts the minimum element from the **MinHeap**, or the maximum element from the **MaxHeap**
 
 #### MinHeap
