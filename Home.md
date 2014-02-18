@@ -9,6 +9,9 @@ The intention is to blend academic concepts with the JavaScript bits of insanity
 Disclaimer: There can be bugs and incorrectness in the definitions and implementations of the algorithms contained in this package, use them at your own risk and feel free to report and contribute!
 
 ## Data Structures
+```javascript
+var DataStructures = require('algorithms.js').DataStructure;
+```
 * [Binary Search Tree](Binary-Search-Tree-(BST))
 * [Heap](Heap)
 * [Linked List](LinkedList)
@@ -18,22 +21,37 @@ Disclaimer: There can be bugs and incorrectness in the definitions and implement
 ## Algorithms
 
 ### Graphs
+```javascript
+var GraphAlgorithms = require('algorithms.js').Graph;
+```
 * [Topological Sort](TopologicalSort)
 
 ### Math
+```javascript
+var MathAlgorithms = require('algorithms.js').Math;
+```
 * [Fibonacci](Fibonacci)
 * [Fisher-Yates](FisherYates)
 * [Euclide's Algorithm - GCD](GCD)
 
 ### Search
+```javascript
+var SearchAlgorithms = require('algorithms.js').Search;
+```
 * [Binary search](BinarySearch)
 * [Breadth-first search](BFS)
 * [Depth-first search](DFS)
 
 ### Sorting
+```javascript
+var Sorting = require('algorithms.js').Sort;
+```
 * [Bubble Sort](BubbleSort)
 * [Merge Sort](MergeSort)
 * [Quicksort](Quicksort)
 
 ### Strings
+```javascript
+var StringAlgorithms = require('algorithms.js').String;
+```
 * [Edit distance](EditDistance)
