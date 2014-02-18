@@ -2,7 +2,7 @@
 
 Algorithms.js is a library that intends to put together JavaScript and basic Computer Science algorithms and data structures.
 
-The intention is to blend academic concepts with the JavaScript bits of insanity.
+The intention is to blend academic concepts with the JavaScript bits of insanity, applying [Atwood's Law](http://www.codinghorror.com/blog/2007/07/the-principle-of-least-power.html) to CS101.
 
 ![](http://i2.kym-cdn.com/entries/icons/original/000/013/034/yeahsciencebitch.PNG)
 
