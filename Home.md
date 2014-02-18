@@ -9,9 +9,6 @@ The intention is to blend academic concepts with the JavaScript bits of insanity
 Disclaimer: There can be bugs and incorrectness in the definitions and implementations of the algorithms contained in this package, use them at your own risk and feel free to report and contribute!
 
 ## Data Structures
-```javascript
-var DataStructures = require('algorithms.js').DataStructure;
-```
 * [[Binary Search Tree (BST)]]
 * [[Heap]]
 * [[Doubly Linked List]]
