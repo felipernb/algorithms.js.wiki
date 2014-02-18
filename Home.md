@@ -12,11 +12,11 @@ Disclaimer: There can be bugs and incorrectness in the definitions and implement
 ```javascript
 var DataStructures = require('algorithms.js').DataStructure;
 ```
-* [Binary Search Tree](Binary-Search-Tree-(BST))
-* [Heap](Heap)
-* [Linked List](LinkedList)
-* [Queue](Queue)
-* [Stack](Stack)
+* [[Binary Search Tree]]
+* [[Heap]]
+* [[Linked List]]
+* [[Queue]]
+* [[Stack]]
 
 ## Algorithms
 
