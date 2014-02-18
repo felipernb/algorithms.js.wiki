@@ -1,5 +1,5 @@
 ## Data Structure
-* [Binary Search Tree](BST)
+* [Binary Search Tree](Binary-Search-Tree-(BST))
 * [Heap](Heap)
 * [Linked List](LinkedList)
 * [Queue](Queue)
