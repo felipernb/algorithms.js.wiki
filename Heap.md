@@ -43,7 +43,7 @@ maxHeap.insert(5);
  */
 ```
 ### heap.isEmpty()
-Boolean indicating weather the heap is empty
+Boolean indicating whether the heap is empty
 ```javascript
 var maxHeap = new Heap.MaxHeap();
 heap.isEmpty(); // true
