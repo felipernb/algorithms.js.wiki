@@ -52,7 +52,7 @@ heap.isEmpty(); // false
 ```
 
 ### heap.extract()
-Extracts the minimum element from the MinHeap, or the maximum element from the MaxHeap
+Extracts the minimum element from the **MinHeap**, or the maximum element from the **MaxHeap**
 
 #### MinHeap
 ```javascript
