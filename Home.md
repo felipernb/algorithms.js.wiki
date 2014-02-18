@@ -8,6 +8,12 @@ The intention is to blend academic concepts with the JavaScript bits of insanity
 
 Disclaimer: There can be bugs and incorrectness in the definitions and implementations of the algorithms contained in this package, use them at your own risk and feel free to report and contribute!
 
+## Installing
+
+```
+npm install git://github.com/felipernb/algorithms.js
+```
+
 ## Data Structures
 * [[Binary Search Tree (BST)]]
 * [[Heap]]
