@@ -1,7 +1,8 @@
-# algorithms.js
-algorithms.js is a library that intends to put together JavaScript and basic Computer Science algorithms and data structures. 
+Algorithms.js is a library that intends to put together JavaScript and basic Computer Science algorithms and data structures.
 
 The intention is to blend academic concepts with the JavaScript bits of insanity.
+
+![](http://i2.kym-cdn.com/entries/icons/original/000/013/034/yeahsciencebitch.PNG)
 
 Disclaimer: There can be bugs and incorrectness in the definitions and implementations of the algorithms contained in this package, use them at your own risk and feel free to report and contribute!
 
