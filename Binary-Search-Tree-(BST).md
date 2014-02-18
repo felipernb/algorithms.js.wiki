@@ -1,4 +1,4 @@
-# Definition
+## Definition
 
 ![](http://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Binary_search_tree.svg/200px-Binary_search_tree.svg.png)
 
@@ -14,9 +14,9 @@ Code: <https://github.com/felipernb/algorithms.js/blob/master/data_structures/bs
 
 Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/bst.js>
 
-# Usage:
+## Usage:
 
-## bst.insert(n)
+### bst.insert(n)
 
 ```javascript
 var bst = new BST();
@@ -40,7 +40,7 @@ bst.insert(100);
  */
 ```
 
-## bst.root
+### bst.root
 
 Points to the Node that is the root of the tree, for the tree above, ```bst.root``` will be:
 ```javascript
@@ -52,7 +52,7 @@ Points to the Node that is the root of the tree, for the tree above, ```bst.root
 }
 ```
 
-## bst.contains(n)
+### bst.contains(n)
 
 Returns if the tree contains the passed element (in O(lg n))
 
@@ -64,7 +64,7 @@ bst.contains(22); //false
 bst.contains(-1); //false
 ```
 
-## bst.remove(n)
+### bst.remove(n)
 
 Removes an element from the tree and reorganizes it (in (O(lg n))
 
@@ -103,5 +103,5 @@ bst.remove(2)
  */
 ```
 
-## bst.size
+### bst.size
 Returns the size of the tree
