@@ -12,7 +12,7 @@ Disclaimer: There can be bugs and incorrectness in the definitions and implement
 ```javascript
 var DataStructures = require('algorithms.js').DataStructure;
 ```
-* [[Binary Search Tree]]
+* [[Binary Search Tree (BST)]]
 * [[Heap]]
 * [[Doubly Linked List]]
 * [[Queue]]
@@ -21,37 +21,22 @@ var DataStructures = require('algorithms.js').DataStructure;
 ## Algorithms
 
 ### Graphs
-```javascript
-var GraphAlgorithms = require('algorithms.js').Graph;
-```
-* [Topological Sort](TopologicalSort)
+* [[Topological Sort]]
 
 ### Math
-```javascript
-var MathAlgorithms = require('algorithms.js').Math;
-```
-* [Fibonacci](Fibonacci)
-* [Fisher-Yates](FisherYates)
-* [Euclide's Algorithm - GCD](GCD)
+* [[Fibonacci]]
+* [[Fisher-Yates]]
+* [[Euclidean Algorithm - GCD]]
 
 ### Search
-```javascript
-var SearchAlgorithms = require('algorithms.js').Search;
-```
-* [Binary search](BinarySearch)
-* [Breadth-first search](BFS)
-* [Depth-first search](DFS)
+* [[Binary search]]
+* [[Breadth-first search (BFS)]]
+* [[Depth-first search (DFS)]]
 
 ### Sorting
-```javascript
-var Sorting = require('algorithms.js').Sort;
-```
-* [Bubble Sort](BubbleSort)
-* [Merge Sort](MergeSort)
-* [Quicksort](Quicksort)
+* [[Bubble Sort]]
+* [[Merge Sort]]
+* [[Quicksort]]
 
 ### Strings
-```javascript
-var StringAlgorithms = require('algorithms.js').String;
-```
-* [Edit distance](EditDistance)
+* [[Edit distance]]
