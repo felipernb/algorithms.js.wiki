@@ -10,6 +10,9 @@ A **binary search tree (BST)**, sometimes also called an ordered or sorted binar
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/Binary_search_tree)
 
+Code: <https://github.com/felipernb/algorithms.js/blob/master/data_structures/bst.js>
+Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/bst.js>
+
 # Usage:
 
 ## bst.insert(n)
@@ -99,6 +102,5 @@ bst.remove(2)
  */
 ```
 
-
-
-
+## bst.size
+Returns the size of the tree
