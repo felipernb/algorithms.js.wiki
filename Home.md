@@ -1,26 +1,26 @@
-## Data Structure
+# Data Structures
 * [Binary Search Tree](Binary-Search-Tree-(BST))
 * [Heap](Heap)
 * [Linked List](LinkedList)
 * [Queue](Queue)
 * [Stack](Stack)
 
-## Algorithms
+# Algorithms
 
-### Graphs
+## Graphs
 * [Topological Sort](TopologicalSort)
 
-### Math
+## Math
 * [Fibonacci](Fibonacci)
 * [Fisher-Yates](FisherYates)
 * [Euclide's Algorithm - GCD](GCD)
 
-### Search
+## Search
 * [Binary search](BinarySearch)
 * [Breadth-first search](BFS)
 * [Depth-first search](DFS)
 
-### Sorting
+## Sorting
 * [Bubble Sort](BubbleSort)
 * [Merge Sort](MergeSort)
 * [Quicksort](Quicksort)
