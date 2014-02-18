@@ -8,4 +8,76 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/Heap_(data_structure))
 
 Code: <https://github.com/felipernb/algorithms.js/blob/master/data_structures/heap.js>
 
-Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/heap.js> 
+Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/heap.js>
+
+## Usage
+
+### Import
+```javascript
+var Heap = require('algorithms.js').DataStructure.Heap;
+```
+
+### Initialization
+#### MaxHeap
+```javascript
+var maxHeap = new Heap.MaxHeap();
+```
+#### MinHeap
+```javascript
+var minHeap = new Heap.MinHeap();
+```
+
+### heap.insert(n)
+Insert the element into the heap, in O(lg n)
+```javascript
+maxHeap.insert(4);
+maxHeap.insert(10);
+maxHeap.insert(5);
+
+/**
+ * Will give you a heap like:
+ *     4
+ * 10     5
+ *
+ * Or, represented as the array: [4, 10, 5]
+ */
+```
+### heap.isEmpty()
+Boolean indicating weather the heap is empty
+```javascript
+var maxHeap = new Heap.MaxHeap();
+heap.isEmpty(); // true
+maxHeap.insert(4);
+heap.isEmpty(); // false
+```
+
+### heap.extract()
+Extracts the minimum element from the MinHeap, or the maximum element from the MaxHeap
+
+#### MinHeap
+```javascript
+var minHeap = new Heap.MinHeap();
+minHeap.insert(200);
+minHeap.insert(0);
+minHeap.insert(10);
+minHeap.insert(3);
+
+minHeap.extract(); // 0
+minHeap.extract(); // 3
+minHeap.extract(); // 10
+minHeap.extract(); // 200
+```
+
+#### MaxHeap
+```javascript
+var maxHeap = new Heap.MaxHeap();
+maxHeap.insert(200);
+maxHeap.insert(0);
+maxHeap.insert(10);
+maxHeap.insert(3);
+
+minHeap.extract(); // 200
+minHeap.extract(); // 10
+minHeap.extract(); // 3
+minHeap.extract(); // 0
+```
