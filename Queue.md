@@ -27,8 +27,8 @@ Pushes an element to the back of the queue (O(1))
 ```javascript
 var q = new Queue();
 q.push(1); // (1)<front
-q.push(2); // (2)->(1)<front
-q.push(3); // (3)->(2)->(1)<front
+q.push(2); // (2)(1)<front
+q.push(3); // (3)(2)(1)<front
 ```
 
 ### Queue.prototype.pop()
@@ -36,8 +36,8 @@ Pops an element from the front of the queue (O(1))
 ```javascript
 var q = new Queue();
 q.push(1); // (1)<front
-q.push(2); // (2)->(1)<front
-q.push(3); // (3)->(2)->(1)<front
+q.push(2); // (2)(1)<front
+q.push(3); // (3)(2)(1)<front
 q.pop(); // 1
 q.pop(); // 2
 q.pop(); //3
@@ -48,8 +48,8 @@ Returns the element from the front of the queue, without removing it (O(1))
 ```javascript
 var q = new Queue();
 q.push(1); // (1)<front
-q.push(2); // (2)->(1)<front
-q.push(3); // (3)->(2)->(1)<front
+q.push(2); // (2)(1)<front
+q.push(3); // (3)(2)(1)<front
 q.peek(); // 1
 q.peek(); // 1
 q.pop(); // 1
