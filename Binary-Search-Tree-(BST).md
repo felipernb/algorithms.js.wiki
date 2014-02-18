@@ -14,7 +14,7 @@ Code: <https://github.com/felipernb/algorithms.js/blob/master/data_structures/bs
 
 Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/bst.js>
 
-## Usage:
+## Usage
 
 ### Import
 ```javascript
