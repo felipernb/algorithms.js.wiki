@@ -14,7 +14,7 @@ var DataStructures = require('algorithms.js').DataStructure;
 ```
 * [[Binary Search Tree]]
 * [[Heap]]
-* [[Linked List]]
+* [[Doubly Linked List]]
 * [[Queue]]
 * [[Stack]]
 
