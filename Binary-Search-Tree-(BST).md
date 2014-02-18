@@ -16,6 +16,11 @@ Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structu
 
 ## Usage:
 
+### Import
+```javascript
+var BST = require('algorithms.js').DataStructure.BST;
+```
+
 ### bst.insert(n)
 
 ```javascript
