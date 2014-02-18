@@ -47,9 +47,9 @@ s.pop(); //1
 Returns the element from the top of the Stack, without removing it (O(1))
 ```javascript
 var q = new Stack();
-s.push(1); // (1)<front
-s.push(2); // (1)(2)<front
-s.push(3); // (1)(2)(3)<front
+s.push(1); // (1)<top
+s.push(2); // (1)(2)<top
+s.push(3); // (1)(2)(3)<top
 s.peek(); // 3
 s.peek(); // 3
 s.pop(); // 3
