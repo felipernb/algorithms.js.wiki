@@ -24,7 +24,7 @@ var list = new LinkedList();
 ```
 
 ### LinkedList.prototype.add(element, i)
-Adds an element to the list in the ith position. If the position is not specified, the element is added to the end of the list.
+Adds an element to the list in the ith position. If the position is not specified, the element is added to the end of the list. O(1) if adding to the end, O(n) if adding to the nth position.
 
 ```javascript
 list.add(1); // (1)
