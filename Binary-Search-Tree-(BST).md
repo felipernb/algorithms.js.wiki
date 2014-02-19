@@ -21,6 +21,19 @@ Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structu
 var BST = require('algorithms.js').DataStructure.BST;
 ```
 
+### Storing complex data types
+A BST can be instantiated with a [[Comparator]] to allow storing and organizing the elements in a custom order.
+
+For example, to store "Person" objects and create the tree based on the Person.age:
+
+```javascript
+var compareFunction = function (a, b) {
+  if (a.age == b.age) return 0;
+  return a.age < b.age ? -1 : 1;
+};
+var bst = new BST(compareFunction);
+```
+
 ### bst.insert(n)
 
 ```javascript
