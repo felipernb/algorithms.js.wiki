@@ -14,4 +14,48 @@ function defaultComparator(a, b) {
 }
 ```
 
+## The Comparator Object
 
+The Comparator Object just provides syntactic sugar for the comparator function.
+
+Code: https://github.com/felipernb/algorithms.js/blob/master/util/comparator.js
+
+```javascript
+/**
+ * Initialize the comparator object with a compare function
+ *
+ * If the function is not passed, it will use the default
+ * compare signs (<, > and ==)
+ *
+ * @param Function
+ */
+function Comparator(compareFn) {
+  if (compareFn) {
+    this.compare = compareFn;
+  }
+}
+
+/**
+ * Default implementation for the compare function
+ */
+Comparator.prototype.compare = function (a, b) {
+  if (a == b) return 0;
+  return a < b ? -1 : 1;
+};
+
+Comparator.prototype.lessThan = function (a, b) {
+  return this.compare(a, b) < 0;
+};
+
+Comparator.prototype.lessThanOrEqual = function (a, b) {
+  return this.lessThan(a, b) || a == b;
+};
+
+Comparator.prototype.greaterThan = function (a, b) {
+  return this.compare(a, b) > 0;
+};
+
+Comparator.prototype.greaterThanOrEqual = function (a, b) {
+  return this.greaterThan(a, b) || a == b;
+};
+```
