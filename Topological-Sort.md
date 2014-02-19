@@ -10,7 +10,7 @@ Code: https://github.com/felipernb/algorithms.js/blob/master/algorithms/graph/to
 
 Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/graph/topological_sort.js
 
-## Usage
+## How to use
 
 ### Import
 ```javascript
