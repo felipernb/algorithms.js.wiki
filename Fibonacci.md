@@ -25,7 +25,8 @@ Code: https://github.com/felipernb/algorithms.js/blob/master/algorithms/math/fib
 
 Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/math/fibonacci.js
 
-## Usage
+## How to use
+
 This package offers three different implementations of Fibonacci:
 * ```require('algorithms.js').Math.fibonacci```
 * ```require('algorithms.js').Math.fibonacci.withMemoization```
