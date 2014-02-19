@@ -10,7 +10,7 @@ Code: https://github.com/felipernb/algorithms.js/blob/master/data_structures/que
 
 Test: https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/queue.js
 
-## Usage
+## How to use
 
 ### Import
 ```javascript
