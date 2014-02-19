@@ -10,7 +10,7 @@ Code: https://github.com/felipernb/algorithms.js/blob/master/data_structures/sta
 
 Test: https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/stack.js
 
-## Usage
+## How to use
 
 ### Import
 ```javascript
