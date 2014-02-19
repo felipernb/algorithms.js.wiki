@@ -11,7 +11,7 @@ Code: https://github.com/felipernb/algorithms.js/blob/master/data_structures/lin
 
 Tests: https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/linked_list.js
 
-## Usage
+## How to use
 
 ### Import
 ```javascript
