@@ -54,24 +54,6 @@ heap.isEmpty(); // false
 ### Heap.prototype.extract()
 Extracts the minimum element from the **MinHeap**, or the maximum element from the **MaxHeap**
 
-### Heap.prototype.heapify(array)
-Initializes a heap with the elements in the array
-```javascript
-var maxHeap = new Heap.MaxHeap();
-maxHeap.heapify([10, 2091, 4, 1, 5, 500, 0, 18, 3, 22, 20]);
-maxHeap.extract(); // 2091
-maxHeap.extract(); // 500
-maxHeap.extract(); // 22
-maxHeap.extract(); // 20
-maxHeap.extract(); // 18
-maxHeap.extract(); // 10
-maxHeap.extract(); // 5
-maxHeap.extract(); // 4
-maxHeap.extract(); // 3
-maxHeap.extract(); // 1
-maxHeap.extract(); // 0
-```
-
 #### MinHeap
 ```javascript
 var minHeap = new Heap.MinHeap();
@@ -98,4 +80,22 @@ minHeap.extract(); // 200
 minHeap.extract(); // 10
 minHeap.extract(); // 3
 minHeap.extract(); // 0
+```
+
+### Heap.prototype.heapify(array)
+Initializes a heap with the elements in the array
+```javascript
+var maxHeap = new Heap.MaxHeap();
+maxHeap.heapify([10, 2091, 4, 1, 5, 500, 0, 18, 3, 22, 20]);
+maxHeap.extract(); // 2091
+maxHeap.extract(); // 500
+maxHeap.extract(); // 22
+maxHeap.extract(); // 20
+maxHeap.extract(); // 18
+maxHeap.extract(); // 10
+maxHeap.extract(); // 5
+maxHeap.extract(); // 4
+maxHeap.extract(); // 3
+maxHeap.extract(); // 1
+maxHeap.extract(); // 0
 ```
