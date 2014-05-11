@@ -54,6 +54,9 @@ heap.isEmpty(); // false
 ### Heap.prototype.extract()
 Extracts the minimum element from the **MinHeap**, or the maximum element from the **MaxHeap**
 
+### Heap.prototype.heapify(array)
+Initializes a heap with the elements in the array
+
 #### MinHeap
 ```javascript
 var minHeap = new Heap.MinHeap();
