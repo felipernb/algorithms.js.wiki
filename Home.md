@@ -26,6 +26,7 @@ npm install git://github.com/felipernb/algorithms.js
 
 ### Graphs
 * [[Topological Sort]]
+* [[Shortest path - Dijkstra]]
 
 ### Math
 * [[Fibonacci]]
