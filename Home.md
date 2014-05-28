@@ -20,6 +20,7 @@ npm install git://github.com/felipernb/algorithms.js
 * [[Doubly Linked List]]
 * [[Queue]]
 * [[Stack]]
+* [[Priority Queue]]
 
 ## Algorithms
 
