@@ -68,7 +68,7 @@ q.extract(); // c
 q.extract(); // b
 ```
 
-### PriorityQueue.changePriority(item, newPriority)
+### PriorityQueue.prototype.changePriority(item, newPriority)
 Changes the priority of one item in the queue
 
 ```javascript
