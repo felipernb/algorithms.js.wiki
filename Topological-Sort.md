@@ -18,10 +18,9 @@ var topsort = require('algorithms.js').Graph.topologicalSort;
 ```
 
 ### Calling
-To run the **topsort**, your graph needs to be represented as an adjacency list, for the graph illustrated above, the representation would be:
+To run the **topsort**, a graph should be passed, for the image above the graph would be something like:
 
 ```javascript
-// For every node, there's a list of nodes that depend on it
 var graph = new Graph();
 graph.addVertex('shirt');
 graph.addVertex('watch');
