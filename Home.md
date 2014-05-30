@@ -11,7 +11,7 @@ Disclaimer: There can be bugs and incorrectness in the definitions and implement
 ## Installing
 
 ```
-npm install git://github.com/felipernb/algorithms.js
+npm install algorithms
 ```
 
 ## Data Structures
