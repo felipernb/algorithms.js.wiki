@@ -14,3 +14,72 @@ Code: <https://github.com/felipernb/algorithms.js/blob/master/data_structures/pr
 
 Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/priority_queue.js>
 
+## How to use
+
+### Import
+```javascript
+var PriorityQueue = require('algorithms.js').DataStructure.PriorityQueue;
+```
+
+### Initialization
+
+```javascript
+// Empty priority queue
+var q = new PriorityQueue();
+
+// Pre-populated priority queue
+var q = new PriorityQueue({a: 1, b:10, c: 5});
+```
+
+### PriorityQueue.prototype.insert(item, priority)
+Insert the element into the priority queue, in O(lg n)
+```javascript
+var q = new PriorityQueue();
+q.insert('a', 4);
+q.insert('b', 10);
+q.insert('c', 5);
+
+/**
+ * Will give you a queue that can be represented like:
+ * ↳ a -> b -> c
+ */
+```
+### PriorityQueue.prototype.isEmpty()
+Boolean indicating whether the queue is empty
+
+```javascript
+var q = new PriorityQueue();
+q.isEmpty(); // true
+q.insert('a', 4);
+q.isEmpty(); // false
+```
+
+### PriorityQueue.prototype.extract()
+Extracts the element with minimum priority from the Queue
+
+```javascript
+var q = new PriorityQueue();
+q.insert('a', 4);
+q.insert('b', 10);
+q.insert('c', 5);
+
+q.extract(); // a
+q.extract(); // c
+q.extract(); // b
+```
+
+### PriorityQueue.changePriority(item, newPriority)
+Changes the priority of one item in the queue
+
+```javascript
+var q = new PriorityQueue();
+q.insert('a', 4);
+q.insert('b', 10);
+q.insert('c', 5);
+
+q.changePriority(b, 1);
+
+q.extract(); // b
+q.extract(); // a
+q.extract(); // c
+```
