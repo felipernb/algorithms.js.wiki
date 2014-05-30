@@ -16,6 +16,7 @@ npm install git://github.com/felipernb/algorithms.js
 
 ## Data Structures
 * [[Binary Search Tree (BST)]]
+* [[Graph]]
 * [[Heap]]
 * [[Doubly Linked List]]
 * [[Queue]]
