@@ -22,19 +22,42 @@ To run the **topsort**, your graph needs to be represented as an adjacency list,
 
 ```javascript
 // For every node, there's a list of nodes that depend on it
-var graph = {
-  'shirt': ['belt', 'tie', 'jacket'],
-  'watch': [],
-  'socks': ['shoes'],
-  'underwear': ['pants', 'shoes'],
-  'pants': ['shoes', 'belt'],
-  'belt': ['jacket'],
-  'shoes': [],
-  'tie': ['jacket'],
-  'jacket': []
-};
+var graph = new Graph();
+graph.addVertex('shirt');
+graph.addVertex('watch');
+graph.addVertex('socks');
+graph.addVertex('underwear');
+graph.addVertex('pants');
+graph.addVertex('belt');
+graph.addVertex('shoes');
+graph.addVertex('tie');
+graph.addVertex('jacket');
+
+// Shirt is needed in order to put belt, tie and jacket
+graph.addEdge('shirt', 'belt');
+graph.addEdge('shirt', 'tie');
+graph.addEdge('shirt', 'jacket');
+
+// Socks are need in order to put shoes
+graph.addEdge('socks', 'shoes');
+
+// Underwear needs to go before pants and shoes (unless you're Superman)
+graph.addEdge('underwear', 'pants');
+graph.addEdge('underwear', 'shoes');
+
+// Pants go before shoes and belt
+graph.addEdge('pants', 'shoes');
+graph.addEdge('pants', 'belt');
+
+// Put the belt before the jacket
+graph.addEdge('belt', 'jacket');
+
+// And the tie as well
+graph.addEdge('tie', 'jacket');
 ```
+
 And when the **topsort** function is called, it will return a [[stack]] contained the nodes sorted:
+
 ```javascript
 var stack = topsort(graph);
 stack.pop(); // underwear
