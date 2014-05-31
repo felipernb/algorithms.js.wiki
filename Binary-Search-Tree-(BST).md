@@ -18,7 +18,7 @@ Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structu
 
 ### Import
 ```javascript
-var BST = require('algorithms.js').DataStructure.BST;
+var BST = require('algorithms').DataStructure.BST;
 ```
 
 ### Storing complex data types
