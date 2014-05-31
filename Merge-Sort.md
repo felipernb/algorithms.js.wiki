@@ -21,7 +21,7 @@ Conceptually, a merge sort works as follows:
 
 ### Import
 ```javascript
-var mergeSort = require('algorithms.js').Sort.mergeSort;
+var mergeSort = require('algorithms').Sort.mergeSort;
 ```
 
 ### Calling
