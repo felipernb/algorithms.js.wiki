@@ -10,7 +10,7 @@ Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/mat
 
 ## How to use
 ```javascript
-var shuffle = require('algorithms.js').Math.fisherYates
+var shuffle = require('algorithms').Math.fisherYates
 var a = [1,2,3,4,5];
 // Shuffles the array in-place
 shuffle(a);
@@ -19,7 +19,7 @@ console.info(a); // [3,5,1,2,4] (or any other random permutation)
 
 ### Extending native Array object
 ```javascript
-var shuffle = require('algorithms.js').Math.fisherYates;
+var shuffle = require('algorithms').Math.fisherYates;
 Array.prototype.shuffle = function () {
   shuffle(this);
 };
