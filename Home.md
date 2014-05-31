@@ -10,6 +10,8 @@ Disclaimer: There can be bugs and incorrectness in the definitions and implement
 
 ## Installing
 
+This package is available in npm (https://www.npmjs.org/package/algorithms)
+
 ```
 npm install algorithms
 ```
