@@ -14,7 +14,7 @@ Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/gra
 
 ### Import
 ```javascript
-var topsort = require('algorithms.js').Graph.topologicalSort;
+var topsort = require('algorithms').Graph.topologicalSort;
 ```
 
 ### Calling
