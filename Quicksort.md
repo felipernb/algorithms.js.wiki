@@ -26,7 +26,7 @@ Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/sor
 
 ### Import
 ```javascript
-var quicksort = require('algorithms.js').Sort.quicksort;
+var quicksort = require('algorithms').Sort.quicksort;
 ```
 
 ### Calling
