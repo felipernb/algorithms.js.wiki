@@ -14,7 +14,7 @@ Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/sor
 
 ### Import
 ```javascript
-var bubbleSort = require('algorithms.js').Sort.bubbleSort;
+var bubbleSort = require('algorithms').Sort.bubbleSort;
 ```
 
 ### Calling
