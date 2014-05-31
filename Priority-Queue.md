@@ -18,7 +18,7 @@ Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structu
 
 ### Import
 ```javascript
-var PriorityQueue = require('algorithms.js').DataStructure.PriorityQueue;
+var PriorityQueue = require('algorithms').DataStructure.PriorityQueue;
 ```
 
 ### Initialization
