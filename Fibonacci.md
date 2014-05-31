@@ -28,9 +28,9 @@ Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/mat
 ## How to use
 
 This package offers three different implementations of Fibonacci:
-* ```require('algorithms.js').Math.fibonacci```
-* ```require('algorithms.js').Math.fibonacci.withMemoization```
-* ```require('algorithms.js').Math.fibonacci.exponential```
+* ```require('algorithms').Math.fibonacci```
+* ```require('algorithms').Math.fibonacci.withMemoization```
+* ```require('algorithms').Math.fibonacci.exponential```
 
 ### Fibonacci in linear time (default implementation)
 
