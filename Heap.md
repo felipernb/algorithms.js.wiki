@@ -14,7 +14,7 @@ Tests: <https://github.com/felipernb/algorithms.js/blob/master/test/data_structu
 
 ### Import
 ```javascript
-var Heap = require('algorithms.js').DataStructure.Heap;
+var Heap = require('algorithms').DataStructure.Heap;
 ```
 
 ### Initialization
