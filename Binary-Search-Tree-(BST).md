@@ -49,7 +49,7 @@ bst.insert(5);
 bst.insert(100);
 
 /**
- * The, you're gonna have something like:
+ * Then, you're gonna have something like:
  * 
  *            4
  *       2          8
