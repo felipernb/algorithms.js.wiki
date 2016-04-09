@@ -6,7 +6,7 @@ Bubble sort is a simple sorting algorithm that works by repeatedly stepping thro
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/Bubble_sort)
 
-Code: https://github.com/felipernb/algorithms.js/blob/master/algorithms/sorting/bubble_sort.js
+Code: https://github.com/felipernb/algorithms.js/blob/master/src/algorithms/sorting/bubble_sort.js
 
 Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/sorting/bubble_sort.js
 
@@ -37,4 +37,3 @@ var reverseOrder = function (a, b) {
 bubbleSort(a, reverseOrder);
 console.info(a); // [20,6,5,4,3,1,-10]
 ```
-
