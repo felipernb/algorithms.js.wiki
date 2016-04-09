@@ -4,9 +4,9 @@
 
 Merge sort is an O(n log n) comparison-based sorting algorithm. Most implementations produce a stable sort, which means that the implementation preserves the input order of equal elements in the sorted output. Mergesort is a divide and conquer algorithm that was invented by John von Neumann in 1945.
 
-Source: (Wikipedia)[http://en.wikipedia.org/wiki/Merge_sort]
+Source: [Wikipedia](http://en.wikipedia.org/wiki/Merge_sort)
 
-Code: https://github.com/felipernb/algorithms.js/blob/master/algorithms/sorting/merge_sort.js
+Code: https://github.com/felipernb/algorithms.js/blob/master/src/algorithms/sorting/merge_sort.js
 
 Test: https://github.com/felipernb/algorithms.js/blob/master/test/algorithms/sorting/merge_sort.js
 
