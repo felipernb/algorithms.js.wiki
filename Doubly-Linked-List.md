@@ -7,7 +7,7 @@ In a **doubly linked list**, each node contains, besides the next-node link, a s
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/Linked_list)
 
-Code: https://github.com/felipernb/algorithms.js/blob/master/data_structures/linked_list.js
+Code: https://github.com/felipernb/algorithms.js/blob/master/src/data_structures/linked_list.js
 
 Tests: https://github.com/felipernb/algorithms.js/blob/master/test/data_structures/linked_list.js
 
