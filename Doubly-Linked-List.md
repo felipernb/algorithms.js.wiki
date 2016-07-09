@@ -15,7 +15,7 @@ Tests: https://github.com/felipernb/algorithms.js/blob/master/test/data_structur
 
 ### Import
 ```javascript
-var LinkedList = require('algorithms').DataStructure.LinkedList;
+var LinkedList = require('algorithms').DataStructures.LinkedList;
 ```
 
 ### Initialization
