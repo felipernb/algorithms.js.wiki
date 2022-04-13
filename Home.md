@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # algorithms.js
 
 Algorithms.js is a library that puts together JavaScript and basic Computer Science algorithms and data structures.
